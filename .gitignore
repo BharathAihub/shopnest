@@ -10,8 +10,8 @@ backend/target/
 .classpath
 .project
 .settings/
-src/shopnest-frontend-copy.zip
-src/shopnest-react-simple.zip
+frontend/src/shopnest-frontend-copy.zip
+frontend/src/shopnest-react-simple.zip
 /ShopNest-Fullstack-WWW.pptx
 /Presentation-Matter.md
 /ShopNest-Presentation.html

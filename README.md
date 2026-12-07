@@ -2,6 +2,11 @@
 
 A React storefront with a Spring Boot REST API and MySQL database.
 
+## Project structure
+
+- `frontend/` - React and Vite application
+- `backend/` - Spring Boot REST API
+
 ## Features
 
 - Browse, search, and filter products served by the backend
@@ -39,7 +44,7 @@ Do not commit real database credentials.
 
 ## Run the frontend
 
-From the project root, run:
+From the `frontend` directory, run:
 
 ```bash
 npm install
